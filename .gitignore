@@ -1,0 +1,11 @@
+/run/
+/.runtime/
+/.paired12h
+/engine/alpha/merged.cpp
+/work/main.cpp
+__pycache__/
+*.pyc
+*.log
+*.exe
+*.out
+/.env*
